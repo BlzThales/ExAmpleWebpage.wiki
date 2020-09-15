@@ -5,6 +5,7 @@ Foram usados as seguintes tecnologias:
  - PHP versão 7.4 (com ênfase no desenvolvimento voltado a OO)
  - Banco de Dados MySQL usando PHPmyadmin
  - Git para controle de versionamento
+
   *nenhum framework para criação de layouts foi utilizado
 
 ![Diagrama ER do projeto](https://github.com/BlzThales/ExAmpleWebpage/blob/master/Project/UMLExAmpleWebsites.PNG)
