@@ -6,7 +6,7 @@ Foram usados as seguintes tecnologias:
  - Git para controle de versionamento
   *nenhum framework para criação de layouts foi utilizado
 
-![Diagrama ER do projeto](https://ibb.co/1q33Jmh)
+![Diagrama ER do projeto](<img src="Project\UMLExAmpleWebsites.PNG">)
 
 
 
